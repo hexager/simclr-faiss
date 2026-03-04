@@ -14,3 +14,5 @@ This notebook builds a visual similarity search system for paintings using self-
 - Chen et al. (2020). *A Simple Framework for Contrastive Learning of Visual Representations*. ICML 2020. arXiv:2002.05709
 - Tan & Le (2019). *EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks*. ICML 2019
 - Johnson et al. (2019). *Billion-scale similarity search with GPUs*. IEEE Transactions on Big Data (FAISS)
+
+Task 2 of 2 for submission. Task 1 here: https://github.com/hexager/cnn-rnn/tree/main
